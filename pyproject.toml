@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "computer-agent"
+version = "0.1.0"
+description = "Local-first macOS AI computer agent bootstrap"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML>=6.0.0",
+  "requests>=2.32.0",
+  "numpy>=2.1.0",
+  "sounddevice>=0.5.6",
+  "keyring>=24.0.0",
+]
+
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+computer-agent = "computer_agent.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "python"}
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["python"]

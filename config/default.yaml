@@ -1,0 +1,13 @@
+app:
+  name: computer-agent
+  debug: false
+  environment: local
+  permissions_mode: least_privilege
+
+runtime:
+  default_log_level: INFO
+  healthcheck_interval_seconds: 30
+
+storage:
+  data_dir: .
+  logs_dir: logs

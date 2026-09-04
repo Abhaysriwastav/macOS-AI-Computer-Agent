@@ -1,0 +1,8 @@
+permissions:
+  filesystem:
+    read: true
+    write: false
+  shell:
+    enabled: false
+  network:
+    enabled: false

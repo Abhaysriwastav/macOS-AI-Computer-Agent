@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.eggs/
+*.egg-info/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.DS_Store
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.htmlcov/
+
+# Build
+build/
+dist/
+bin/
+macos/VisionBridge/bin/
+
+# Local database & caches
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
